@@ -41,7 +41,7 @@ However, there was a lot of positive feedback regarding the design, size, and pl
 ##
 
 # _**Second Iteration**_
-<img width="1315" height="832" alt="Powerplant_V2" src="https://github.com/user-attachments/assets/a4160f44-2817-4801-88c5-8a406b038faf" />
+<img width="1315" height="750" alt="Powerplant_V2" src="https://github.com/user-attachments/assets/a4160f44-2817-4801-88c5-8a406b038faf" />
 
 ###
 
