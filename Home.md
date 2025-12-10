@@ -18,14 +18,31 @@ I found ideas of the kind of level I wanted to make, and I was inspired by other
 My first draft included the tower in the middle as well as a small building/room on the other side. I wanted the verticality to be a major part of my map, so there are essentially 3 levels, with the room being the highest and the stairs leading down to the shotgun being the lowest part. I also included multiple jump pads to traverse to and from each level and weapon spawns. I knew the shotgun was very strong, so I made them more scarce in the map, with only 2 available. I also included a net gun spawner on the top of the tower for anyone who managed to get there. 
 
 During the first playtest, I learned a lot about my map. The main problem that needed to be looked into was the spawns.
-##
+###
+
 <img width="750" height="396" alt="Screenshot 2025-12-09 205127" src="https://github.com/user-attachments/assets/a7735752-d0ad-495f-b4bf-ff299a6881b7" />
 
 ### 
 The majority of problems people came across were either the player spawns or the weapon spawns. There were too few player spawns, and they were too close together, so some players from opposite teams would start the round together. And I had placed the wrong kind of weapon spawns, so instead of refilling any lost ammo, the spawner would just add another gun into the inventory, which was not intended.
-People also requested more rooms and pathways, and to create a room inside the main tower. The top of the tower was a very popular spot for players, so I also wanted to make it more accessible
+People also requested more rooms and pathways, as well as adding a room inside the main tower. The top of the tower was a very popular spot for players, so I also wanted to make it more accessible.
 ### 
+
 <img width="730" height="461" alt="Screenshot 2025-12-09 213358" src="https://github.com/user-attachments/assets/4598b5fd-0063-4cc7-a7c7-8bfff1617b67" />
 
-## 
+###
 
+However, there was a lot of positive feedback regarding the design, size, and placement of weapon and healing spawners across the map.
+
+###
+
+<img width="595" height="285" alt="Screenshot 2025-12-10 214949" src="https://github.com/user-attachments/assets/5508b4ae-54e4-4c03-8539-69954037334a" />
+<img width="746" height="319" alt="Screenshot 2025-12-10 225552" src="https://github.com/user-attachments/assets/7ee01515-7747-4e47-8dbb-6c818fe37071" />
+
+##
+
+# _**Second Iteration**_
+<img width="1315" height="832" alt="Powerplant_V2" src="https://github.com/user-attachments/assets/a4160f44-2817-4801-88c5-8a406b038faf" />
+
+###
+
+So for my second iteration of the level, I wanted to focus on the main problems that were discovered during the first playtest. First, I worked on adding a new platform area even lower at the bottom of the tower. This area is used to hold the entrance to the tower, which I hollowed out and decorated to create cover as well as an interesting design. The tower also holds a launchpad to allow players to reach the very top of the tower, where the net gun is located. Next, I fixed both problems with the spawners. I added and spaced out player spawns to fix the team spawn issues, and also replaced all the weapon spawners to make sure they worked correctly while playing. I then focused on adding more cover around the map and changed the boxes at spawn to allow easier access to the weapons in them. Some players noticed they could get blocked in by another player and get stuck. Instead of removing the idea of the weapon boxes, I opened up another side of the box to allow easier access in and out of them to solve this issue.
