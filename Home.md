@@ -49,7 +49,7 @@ So for my second iteration of the level, I wanted to focus on the main problems 
 
 ###
 
-The second playtest gave slightly more positive results, as the problems from before were more or less ironed out. People were happy with the weapon spawns, but the idea of spawn camping/killing was very mixed.
+The second playtest gave slightly more positive results, as the problems from before were more or less ironed out. People were happy with the weapon spawns, but the idea of spawn camping/killing was very mixed. Another issue I found was that a lot of people were abusing the dash. Because I hadn't changed the cooldown yet, they would use it to just fly around the map and get to the top of the tower, so I wanted to change that for my next iteration.
 
 ###
 
@@ -70,6 +70,14 @@ People were generally happy with the added cover around the map and the newer ar
 
 # _*Third Iteration*_
 
-##
+###
 
 <img width="1137" height="813" alt="Screenshot 2025-12-11 020654" src="https://github.com/user-attachments/assets/72a1b6ba-966b-40ae-b471-adc8ae623d32" />
+
+###
+
+So for my final iteration, I first addressed the dash. I did this by adjusting the strength of the dash in the blueprints to a lower value, making players unable to exploit it. This is so players can't just fly around the map and get anywhere they want. So the new dash will encourage players to explore the map more and use jump pads and other weapon spawners.
+
+Once I was happy with that, I decided to make the lower area at the bottom of the stairs less open by closing off the platform to create a room containing health, jump pads and a shotgun spawn, with added cover on the roof. I then decided I wanted to make the inside of the tower easier to get into, so I made entrances from the middle section for players to drop down into. I decided this because some players said in the questionnaire that they didn't find the way into the middle tower.
+
+Finally, I wanted to decorate the level with effects and lights. I added a green glow to the tower, which created a cool effect of the light flowing out of the different entrances and the top of the tower. I also created a rough mountain landscape around the main level to build the world around it, as well as adjusted the directional light to give colour and shadows to the map to make it more appealing.
