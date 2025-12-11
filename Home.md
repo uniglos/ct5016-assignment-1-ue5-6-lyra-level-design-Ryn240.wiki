@@ -53,4 +53,16 @@ The second playtest gave slightly more positive results, as the problems from be
 
 ###
 
-<img width="746" height="319" alt="Screenshot 2025-12-10 225552" src="https://github.com/user-attachments/assets/6936c8e5-f0fb-443d-9088-2cf51d2e14c6" />
+<img width="753" height="304" alt="Screenshot 2025-12-11 013625" src="https://github.com/user-attachments/assets/660031eb-ee35-4c68-8547-41a96423362b" />
+
+
+###
+
+People were generally happy with the added cover around the map and the newer areas. And it was also good to see that the map hadn't become too large or confusing for players to navigate, given the new lower areas and interior. 
+
+### 
+
+<img width="748" height="309" alt="Screenshot 2025-12-11 015016" src="https://github.com/user-attachments/assets/e7ad77b2-d067-4fb8-aeb1-86af61915c8f" />
+<img width="754" height="320" alt="Screenshot 2025-12-11 014620" src="https://github.com/user-attachments/assets/e7f18591-d775-40ae-beb4-62af226ac859" />
+<img width="580" height="297" alt="Screenshot 2025-12-11 014331" src="https://github.com/user-attachments/assets/146f2cd1-9bfb-4356-9f60-45c2839aa6e8" />
+
