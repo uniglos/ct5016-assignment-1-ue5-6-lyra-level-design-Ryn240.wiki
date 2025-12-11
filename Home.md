@@ -46,3 +46,11 @@ However, there was a lot of positive feedback regarding the design, size, and pl
 ###
 
 So for my second iteration of the level, I wanted to focus on the main problems that were discovered during the first playtest. First, I worked on adding a new platform area even lower at the bottom of the tower. This area is used to hold the entrance to the tower, which I hollowed out and decorated to create cover as well as an interesting design. The tower also holds a launchpad to allow players to reach the very top of the tower, where the net gun is located. Next, I fixed both problems with the spawners. I added and spaced out player spawns to fix the team spawn issues, and also replaced all the weapon spawners to make sure they worked correctly while playing. I then focused on adding more cover around the map and changed the boxes at spawn to allow easier access to the weapons in them. Some players noticed they could get blocked in by another player and get stuck. Instead of removing the idea of the weapon boxes, I opened up another side of the box to allow easier access in and out of them to solve this issue.
+
+###
+
+The second playtest gave slightly more positive results, as the problems from before were more or less ironed out. People were happy with the weapon spawns, but the idea of spawn camping/killing was very mixed.
+
+###
+
+<img width="746" height="319" alt="Screenshot 2025-12-10 225552" src="https://github.com/user-attachments/assets/6936c8e5-f0fb-443d-9088-2cf51d2e14c6" />
